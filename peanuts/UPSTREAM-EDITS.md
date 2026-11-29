@@ -4650,3 +4650,13 @@ Adds the Android game profile and generated shader tables for The Binding of Isa
 Frame rate: `fps_limit_present 1`, `fps_modes 20,30,60`. With Repentance, 20, 30 and 60 kept game speed on the AYN Thor (Turnip 27.0.0-R2, 2026-11-30); 45 ran about 1.5 times fast.
 
 Upstream candidate: yes (the game profile).
+
+### DEAD OR ALIVE Xtreme 3 Scarlet (01009CC00C97C000) game profile (2026-11-30)
+
+Adds the Android game profile and generated shader tables for DEAD OR ALIVE Xtreme 3 Scarlet, the free-to-play edition (update 1.0.6, `v393216`), Koei Tecmo's KTGL engine on SDK 6.4.2. Its shader tables need the split's `.lnk` reader (#1244); 7 of its shaders are run-time GLSLC compiles captured on the phone (`DM_GLSLC_CAPTURE`).
+
+| File | Hunks | Change | Marker |
+|---|---|---|---|
+| `dm/games/01009CC00C97C000/` (new: `game.tsv`, `README.md`, shader tables, `shader_files.tsv`) + its row in `dm/games/README.md` | 1 | Peanuts-only profile for DEAD OR ALIVE Xtreme 3 Scarlet (`1.0.6`) | marked (`game.tsv`, `README.md`, row); generated tables allow-listed in `peanuts/upstream-unmarked.txt` |
+
+Upstream candidate: yes (the game profile).
